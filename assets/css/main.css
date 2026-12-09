@@ -192,3 +192,32 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
 @media(prefers-reduced-motion:reduce){
  .hero-visual .globe-map-track{animation:none!important}
 }
+
+/* YouTube icon inside buttons */
+.button-icon{width:18px;height:18px;flex:0 0 auto;display:block}
+
+/* Courses section */
+.courses-section{background:var(--bg-soft)}
+.course-card{display:grid;grid-template-columns:1.02fr .98fr;margin-top:26px;border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.course-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 18px 45px #0002}
+.course-media{position:relative;display:block;background:var(--bg)}
+.course-media img{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+.course-play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.course-play svg{width:62px;height:62px;filter:drop-shadow(0 10px 24px #0009);transition:transform .25s}
+.course-card:hover .course-play svg{transform:scale(1.08)}
+.course-body{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(22px,3vw,36px)}
+.course-tag{align-self:flex-start;padding:5px 11px;border:1px solid var(--line);border-radius:30px;color:var(--accent-2);font-size:.66rem;font-weight:700}
+.course-title{font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:800;line-height:1.75}
+.course-cta{display:inline-flex;align-items:center;gap:8px;color:var(--accent-2);font-size:.8rem;font-weight:700}
+.course-card:hover .course-cta{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.course-card{grid-template-columns:1fr}.course-play svg{width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){.course-card,.course-play svg{transition:none}}
+
+/* Narrow header: keep the menu button reachable and the menu readable */
+@media(max-width:900px){
+ .theme-mode-select{display:none}
+}
+@media(max-width:680px){
+ .header-inner{gap:12px}
+ .brand small{display:none}
+}
