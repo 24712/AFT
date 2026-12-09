@@ -146,5 +146,10 @@
   "mobility_motor": "Motorcycles: electrical, lighting and audio upgrades.",
   "mobility_car": "Cars: electrical accessories, lighting and audio.",
   "mobility_battery": "Assess 1.5V and 3V devices for safe lithium battery retrofits with suitable regulation, charging and protection.",
-  "contact_youtube": "AFT YouTube channel ↗"
+  "contact_youtube": "AFT YouTube channel ↗",
+  "courses_title": "Our courses",
+  "courses_intro": "We explain cybersecurity from zero in Arabic, one episode at a time, on our YouTube channel.",
+  "courses_tag": "Cybersecurity series",
+  "courses_ep1": "Episode 1: spot a scam message before you fall for it",
+  "courses_cta": "Watch the episode on YouTube ↗"
 }
