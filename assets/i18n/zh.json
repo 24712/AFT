@@ -146,5 +146,10 @@
   "mobility_motor": "摩托车：电气、音响和照明升级。",
   "mobility_car": "汽车：电气配件、照明和音响。",
   "mobility_battery": "评估将 1.5V 和 3V 设备改为带稳压、充电和保护的锂电池组。",
-  "contact_youtube": "AFT YouTube 频道 ↗"
+  "contact_youtube": "AFT YouTube 频道 ↗",
+  "courses_title": "我们的课程",
+  "courses_intro": "在我们的 YouTube 频道上，从零开始一集一集讲解网络安全。",
+  "courses_tag": "网络安全系列",
+  "courses_ep1": "第 1 集：在被骗之前识破诈骗信息",
+  "courses_cta": "在 YouTube 观看本集 ↗"
 }
