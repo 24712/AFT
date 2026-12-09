@@ -146,5 +146,10 @@
   "mobility_motor": "オートバイ：電装、音響、照明の改良。",
   "mobility_car": "自動車：電装品、照明、音響。",
   "mobility_battery": "1.5V・3V機器を電圧調整、充電、保護付きリチウム電池に変更できるか評価。",
-  "contact_youtube": "AFTのYouTubeチャンネル ↗"
+  "contact_youtube": "AFTのYouTubeチャンネル ↗",
+  "courses_title": "私たちのコース",
+  "courses_intro": "サイバーセキュリティをゼロから、エピソードごとに YouTube チャンネルで解説します。",
+  "courses_tag": "サイバーセキュリティシリーズ",
+  "courses_ep1": "第1回：詐欺メッセージに引っかかる前に見抜く方法",
+  "courses_cta": "YouTube でこの回を見る ↗"
 }
