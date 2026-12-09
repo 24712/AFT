@@ -146,5 +146,10 @@
   "mobility_motor": "Moto: aggiornamenti elettrici, audio e luci.",
   "mobility_car": "Auto: accessori elettrici, luci e audio.",
   "mobility_battery": "Valutare dispositivi da 1,5 V e 3 V per batterie al litio con regolazione, ricarica e protezione.",
-  "contact_youtube": "Canale YouTube di AFT ↗"
+  "contact_youtube": "Canale YouTube di AFT ↗",
+  "courses_title": "I nostri corsi",
+  "courses_intro": "Spieghiamo la cybersecurity da zero, episodio dopo episodio, sul nostro canale YouTube.",
+  "courses_tag": "Serie cybersecurity",
+  "courses_ep1": "Episodio 1: riconoscere il messaggio truffa prima di caderci",
+  "courses_cta": "Guarda l'episodio su YouTube ↗"
 }
