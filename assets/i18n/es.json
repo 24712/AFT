@@ -146,5 +146,10 @@
   "mobility_motor": "Motocicletas: mejoras eléctricas, audio e iluminación.",
   "mobility_car": "Automóviles: accesorios eléctricos, luces y audio.",
   "mobility_battery": "Evaluar dispositivos de 1,5 V y 3 V para adaptación a litio con regulación, carga y protección.",
-  "contact_youtube": "Canal de YouTube de AFT ↗"
+  "contact_youtube": "Canal de YouTube de AFT ↗",
+  "courses_title": "Nuestros cursos",
+  "courses_intro": "Explicamos la ciberseguridad desde cero, episodio a episodio, en nuestro canal de YouTube.",
+  "courses_tag": "Serie de ciberseguridad",
+  "courses_ep1": "Episodio 1: detecta el mensaje fraudulento antes de caer",
+  "courses_cta": "Ver el episodio en YouTube ↗"
 }
