@@ -210,6 +210,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
 .course-title{font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:800;line-height:1.75}
 .course-cta{display:inline-flex;align-items:center;gap:8px;color:var(--accent-2);font-size:.8rem;font-weight:700}
 .course-card:hover .course-cta{text-decoration:underline;text-underline-offset:4px}
+.courses-section .course-shorts{margin-top:24px}
 @media(max-width:760px){.course-card{grid-template-columns:1fr}.course-play svg{width:52px;height:52px}}
 @media(prefers-reduced-motion:reduce){.course-card,.course-play svg{transition:none}}
 
@@ -221,3 +222,4 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
  .header-inner{gap:12px}
  .brand small{display:none}
 }
+
