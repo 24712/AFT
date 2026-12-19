@@ -1,6 +1,6 @@
 (() => {
  const root=document.documentElement,nav=document.getElementById("mainNav"),menu=document.getElementById("menuToggle"),progress=document.getElementById("scrollProgress"),year=document.getElementById("currentYear");
- const search=document.getElementById("serviceSearch"),cards=[...document.querySelectorAll(".service-card")],filters=[...document.querySelectorAll(".filter-button")],noResults=document.getElementById("noResults"),count=document.getElementById("resultCount");let active="all";
+ const search=document.getElementById("serviceSearch"),cards=[...document.querySelectorAll(".service-grid .service-card")],filters=[...document.querySelectorAll(".filter-button")],noResults=document.getElementById("noResults"),count=document.getElementById("resultCount");let active="all";
  if(year)year.textContent=new Date().getFullYear();
  menu?.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});
  nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu?.setAttribute("aria-expanded","false");}));
@@ -10,3 +10,10 @@
  search?.addEventListener("input",filter);filters.forEach(b=>b.addEventListener("click",()=>{active=b.dataset.filter;filters.forEach(x=>x.classList.toggle("active",x===b));filter();}));document.addEventListener("aft:languagechange",filter);
  const reveal=document.querySelectorAll(".reveal");if("IntersectionObserver"in window){const observer=new IntersectionObserver((entries,obs)=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("is-visible");obs.unobserve(e.target);}}),{threshold:.1});reveal.forEach(x=>observer.observe(x));}else reveal.forEach(x=>x.classList.add("is-visible"));filter();
 })();
+
+/* Reveal safety net: if the observer never fires, reveal anything that reaches the viewport. */
+(()=>{const left=()=>document.querySelectorAll(".reveal:not(.is-visible)");let tick=false;
+const sweep=()=>{tick=false;left().forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.95)el.classList.add("is-visible")});};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(sweep);}},{passive:true});
+addEventListener("resize",sweep,{passive:true});
+setTimeout(sweep,2000);})();
