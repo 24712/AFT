@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="محوّل MHT إلى HTML: أداة من AFT تحوّل ملفات أرشيف الويب ‎.mht‎ و‎.mhtml‎ إلى صفحات HTML داخل المتصفح.">
+<title>محوّل MHT إلى HTML — AFT</title>
+<link rel="icon" href="../../Logo/AFT.svg" type="image/svg+xml"><link rel="icon" href="/AFT/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/AFT/favicon-32x32.png"><link rel="icon" type="image/png" sizes="192x192" href="/AFT/favicon-192x192.png"><link rel="apple-touch-icon" sizes="180x180" href="/AFT/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/main.css">
+<script>
+(function(){try{
+  var S=["ar","en","fr","es","it","ru","zh","ja"];
+  var v=localStorage.getItem("aft-theme");
+  var pref=(v==="light"||v==="dark")?v:"auto";
+  var t=(pref==="auto")?((window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"):pref;
+  document.documentElement.setAttribute("data-theme",t);
+  document.documentElement.setAttribute("data-theme-pref",pref);
+  document.documentElement.style.colorScheme=t;
+  var l=localStorage.getItem("aft-language");
+  if(S.indexOf(l)<0){
+    var L=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||"en"];
+    l="en";
+    for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().split("-")[0];if(S.indexOf(c)>=0){l=c;break;}}
+    localStorage.setItem("aft-language",l);
+  }
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==="ar")?"rtl":"ltr";
+}catch(e){}})();
+</script>
+<script defer src="../../assets/js/theme.js"></script>
+<style>
+.tool-shell{display:flex;flex-direction:column;height:100vh;height:100dvh;background:var(--bg)}
+.tool-bar{flex:none;display:flex;align-items:center;gap:16px;flex-wrap:wrap;min-height:78px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--header);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.tool-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--text)}
+.tool-brand img{width:34px;height:34px;border-radius:9px;display:block}
+.tool-brand span{display:flex;flex-direction:column;line-height:1.15}
+.tool-brand strong{font-size:1.02rem;letter-spacing:.02em}
+.tool-brand small{font:600 .4rem var(--font-en);letter-spacing:.12em;color:var(--muted)}
+.tool-bar-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:.8rem;font-weight:700}
+.tool-bar-actions{margin-inline-start:auto;gap:8px}
+.tool-bar-links a{color:var(--accent-2);text-decoration:none}
+.tool-bar-links a:hover,.tool-bar-links a:focus-visible{text-decoration:underline}
+.tool-downloads{flex:none;display:flex;align-items:flex-start;gap:10px 18px;flex-wrap:wrap;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--surface)}
+.tool-dl-latest{flex:none;display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border-radius:11px;background:var(--accent);color:#fff;font-size:.82rem;font-weight:700;text-decoration:none;transition:filter .2s}
+.tool-dl-latest:hover{filter:brightness(1.08)}
+.tool-dl-latest svg{width:16px;height:16px;flex:none}
+.tool-dl-latest small{font-weight:600;opacity:.85;font-size:.72rem}
+.tool-dl-latest .tool-dl-tag{color:inherit;opacity:.9}
+.tool-dl-more{font-size:.78rem;flex:1 1 320px;min-width:0;align-self:center}
+.tool-dl-more summary{cursor:pointer;color:var(--accent-2);font-weight:700;padding:6px 2px}
+.tool-dl-panel{margin-top:8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);max-width:720px}
+.tool-dl-note{margin:0 0 10px;color:var(--muted);font-size:.74rem;line-height:1.7}
+.tool-dl-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px}
+.tool-dl-list a{display:flex;align-items:center;gap:7px;color:var(--text);text-decoration:none;padding:4px 0;font-size:.76rem}
+.tool-dl-list a:hover{color:var(--accent-2)}
+.tool-dl-tag{color:var(--muted);font-size:.68rem}
+.tool-frame{flex:1;width:100%;border:0;display:block;background:var(--bg)}
+@media(max-width:680px){
+  .tool-bar{min-height:66px;padding:8px 12px;gap:10px}
+  .tool-brand small{display:none}
+  .tool-bar-links{gap:12px;font-size:.72rem;order:3;flex:1 1 100%}
+  .tool-bar-actions{gap:6px}
+  .tool-downloads{padding:9px 12px;gap:10px}
+  .tool-dl-list{grid-template-columns:1fr}
+  .tool-dl-more{flex:1 1 100%;align-self:stretch}
+  .tool-dl-more summary{padding:2px}
+}
+</style>
+</head>
+<body>
+<div class="tool-shell">
+<header class="tool-bar">
+<a class="tool-brand" href="../../index.html"><img src="../../Logo/AFT.png" alt="AFT" width="34" height="34"><span><strong>AFT</strong><small>ADVANCED FUTURE TECHNOLOGY</small></span></a>
+<nav class="tool-bar-links">
+<a href="../../index.html#projects" data-i18n="back">← رجوع إلى المشاريع</a>
+<a href="https://github.com/24712/mht-to-html" target="_blank" rel="noopener" data-i18n="star">لو عايز تدعمنا حط نجمة على GitHub ↗</a>
+</nav>
+<div class="header-actions tool-bar-actions">
+<span class="lang-field"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.4 4 5.6 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.6-4-9s1.4-6.6 4-9Z"/></svg><select id="languageSelect" class="language-select" aria-label="Website language"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option></select></span>
+<button id="themeToggle" class="icon-button theme-cycle" type="button" aria-label="تبديل المظهر" title="تبديل المظهر"><svg class="i-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.6" y="4" width="18.8" height="13" rx="2"/><path d="M8.6 21h6.8"/><path d="M12 17v4"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg></button>
+</div>
+</header>
+<div class="tool-downloads" id="toolDownloads"></div>
+<iframe class="tool-frame" id="toolFrame" title="MHT to HTML"></iframe>
+</div>
+<script src="i18n.js"></script>
+<script src="layer.js"></script>
+</body>
+</html>
