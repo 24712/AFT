@@ -167,6 +167,8 @@
   "group_projects": "Projects",
   "group_tools": "Helper tools",
   "project_mht_desc": "A converter for web archive files: it turns .mht and .mhtml into a ready HTML page, running in the browser.",
+  "project_bmi_desc": "A BMI calculator: enter weight and height and see the result on a colour scale, in two languages and several units.",
+  "project_cal_desc": "An Arabic calisthenics assessment sheet: one page, ready to print on A4.",
   "project_try_online": "Try it online",
   "theme_to_light": "Switch to light mode",
   "theme_to_dark": "Switch to dark mode",
