@@ -17,3 +17,10 @@ const sweep=()=>{tick=false;left().forEach(el=>{if(el.getBoundingClientRect().to
 addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(sweep);}},{passive:true});
 addEventListener("resize",sweep,{passive:true});
 setTimeout(sweep,2000);})();
+
+/* Back to top: one control, shown after the first screen. */
+(()=>{const btn=document.getElementById("toTop");if(!btn)return;
+const brand=document.querySelector(".site-header .brand");
+const toggle=()=>btn.classList.toggle("is-visible",scrollY>innerHeight*.9);
+addEventListener("scroll",toggle,{passive:true});addEventListener("resize",toggle,{passive:true});toggle();
+btn.addEventListener("click",()=>{const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:0,behavior:rm?"auto":"smooth"});if(brand)setTimeout(()=>brand.focus({preventScroll:true}),rm?0:420);});})();
