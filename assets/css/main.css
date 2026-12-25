@@ -273,3 +273,26 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
 .repo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:12px}
 .repo-card{display:flex;flex-direction:column}
 .repo-media{display:flex;align-items:c
+.repo-mark{width:28px;height:28px;flex:none}
+.repo-lang{font:700 .68rem var(--font-en);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);direction:ltr;unicode-bidi:isolate}
+.repo-card .service-content{display:flex;flex-direction:column;flex:1}
+.repo-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:auto;padding-top:14px}
+.repo-actions .service-link{margin-top:0}
+.repo-actions .repo-try{padding:7px 13px;border-radius:9px;background:var(--accent);color:#fff;font-size:.76rem;transition:filter .2s}
+.repo-actions .repo-try:hover{filter:brightness(1.08)}
+.repo-support{margin-top:10px;color:var(--muted);font-size:.76rem;line-height:1.7}
+@media(max-width:680px){.repo-grid{grid-template-columns:1fr}}
+/* Language control: globe before the current language name */
+.lang-field{position:relative;display:inline-flex;align-items:center;flex:none}
+.lang-field .lang-globe{position:absolute;inset-inline-start:9px;width:15px;height:15px;color:var(--muted);pointer-events:none}
+.lang-field select{padding-inline-start:29px}
+@media(max-width:680px){.lang-field .lang-globe{width:13px;height:13px;inset-inline-start:7px}.lang-field select{padding-inline-start:24px}}
+/* One theme control: a single button that cycles auto → light → dark */
+.theme-cycle svg{width:18px;height:18px;display:none}
+.theme-cycle .i-auto{display:block}
+html[data-theme-pref="light"] .theme-cycle .i-auto,
+html[data-theme-pref="dark"] .theme-cycle .i-auto{display:none}
+html[data-theme-pref="light"] .theme-cycle .i-sun{display:block}
+html[data-theme-pref="dark"] .theme-cycle .i-moon{display:block}
+.theme-cycle:hover{border-color:var(--accent)}
+@media(max-width:680px){.theme-cycle{width:36px;height:36px}}
