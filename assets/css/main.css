@@ -272,7 +272,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);co
 .repo-group-title{font-size:.95rem;margin:0 0 10px;color:var(--text)}
 .repo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:12px}
 .repo-card{display:flex;flex-direction:column}
-.repo-media{display:flex;align-items:c
+.repo-media{display:flex;align-items:center;justify-content:center;gap:10px;min-height:96px;padding:18px;border-bottom:1px solid var(--line);background:linear-gradient(150deg,var(--surface-2),var(--bg-soft));color:var(--accent-2)}
 .repo-mark{width:28px;height:28px;flex:none}
 .repo-lang{font:700 .68rem var(--font-en);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);direction:ltr;unicode-bidi:isolate}
 .repo-card .service-content{display:flex;flex-direction:column;flex:1}
